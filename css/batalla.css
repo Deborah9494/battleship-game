@@ -1,0 +1,142 @@
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Papyrus, fantasy;
+    background: linear-gradient(270deg, lightblue, lightgray, gray);
+}
+
+#main {
+    margin: 5%;
+    padding: 15px;
+    background-color: white;
+    border: 1px solid black;
+    box-shadow: 5px 10px;
+}
+
+h1, h2, h3, p {
+    text-transform: capitalize;
+    text-align: center;
+    margin: 0px;
+}
+
+div.actions {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+button.start {
+    border: 2px solid black;
+    border-width: 1px 2px 2px 1px;
+    border-radius: 30px;
+    padding: 10px 45px;
+    margin: 5px auto;
+    font-size: 20px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.2s ease;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    font-family: Papyrus;
+    background-color: lightgoldenrodyellow;
+}
+
+#game, .info {
+    display: flex;
+    justify-content: space-around;
+    margin-bottom: 15px;
+}
+
+
+.player-box {
+    border: 1px solid blue;
+    border-radius: 10px;
+    padding: 10px 20px;
+    text-align: center;
+    box-shadow: 2px 2px 8px lightblue;
+}
+
+.user-msg, .enemy-msg {
+    max-height: 40px;
+    overflow-y: auto;
+    border: 1px solid gray;
+    padding: 5px;
+    background-color: #f9f9f9;
+    font-family: monospace;
+    font-size: 14px;
+    text-align: left;
+    width: 385px;
+}
+.user-msg div, .enemy-msg div {
+    margin: 2px 0;
+}
+
+.legend, .ships {
+    padding: 5px;
+}
+
+table{
+    border-collapse: collapse;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 0 25px lightblue;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.box, .user, .enemy, .legend-user, .legend-enemy {
+    margin-left: auto;
+    margin-right: auto;
+    margin-top: 18px;
+} 
+
+td {
+    width: 40px;
+    height: 38px;
+    border: 1px solid blue;
+    white-space: nowrap;
+    text-align: center; 
+    vertical-align: middle;
+}
+
+
+.none {
+    display: none;
+}
+
+td:hover {
+    background-color: yellow;
+}
+
+.user td.carrier, .info td.carrier {
+    background-color: rgba(240, 128, 128, 0.829);
+}
+
+.user td.battleship, .info td.battleship {
+    background-color: rgba(255, 160, 122, 0.835);
+}
+
+
+.user td.cruiser, .info td.cruiser {
+    background-color: rgba(238, 130, 238, 0.356); 
+}
+
+.user td.submarine, .info td.submarine {
+    background-color: lightgoldenrodyellow;
+}
+
+.user td.destroyer, .info td.destroyer {
+    background-color: lightcyan;
+}
+
+h3.turn {
+    background-color: yellow;
+}
+
+@media (max-width: 1048px) {
+    #game, .info {
+        display: flex;
+        margin-bottom: 15px;
+        flex-direction: column;
+    }
+    
+}
